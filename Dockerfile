@@ -7,10 +7,6 @@ LABEL version="latest"
 # 增加非交互式环境变量，防止 Ubuntu 20.04 安装 tzdata 等服务时弹出时区选择卡死构建
 ENV DEBIAN_FRONTEND=noninteractive
 
-# 1. 替换为阿里云 Ubuntu APT 软件源以加速下载
-RUN sed -i 's/archive.ubuntu.com/mirrors.aliyun.com/g' /etc/apt/sources.list && \
-    sed -i 's/security.ubuntu.com/mirrors.aliyun.com/g' /etc/apt/sources.list
-
 # set ENV
 ENV DISPLAY :0
 
