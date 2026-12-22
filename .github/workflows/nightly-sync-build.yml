@@ -1,8 +1,8 @@
-name: Nightly upstream sync and Docker build
+name: Monthly upstream sync and Docker build
 
 on:
   schedule:
-    - cron: "0 2 * * *"
+    - cron: "0 2 1 * *"
   workflow_dispatch:
 
 permissions:
